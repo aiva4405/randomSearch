@@ -67,9 +67,9 @@ int randomSearchDisplay(const int& startValue, const int& endValue) {
             curr -= genRandNumber(1,diff);
         }
         numTries++;
-        cout << "Try " << numTries << ": " << curr << endl; //Uncomment to see individual tries
+        cout << "Try " << numTries << ": " << curr << endl;
     }
-    cout << "Found number in " << numTries << " tries" << endl; // Uncomment to see total tries in each attempt
+    cout << "Found number in " << numTries << " tries" << endl;
     return numTries;
 }
 
